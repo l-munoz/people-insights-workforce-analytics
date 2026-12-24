@@ -1,5 +1,5 @@
 let
-    Source = Csv.Document(File.Contents("C:\Users\Muñoz\Downloads\hr_employees_raw.csv"),[Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    Source = Csv.Document(File.Contents("C:\Users\Muñoz\Documents\HRIS Portfolio\hr_employees_raw.csv"),[Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),
     PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
     // 1. Remove duplicate Employee_ID rows
     RemovedDuplicates = Table.Distinct(PromotedHeaders, {"Employee_ID"}),
