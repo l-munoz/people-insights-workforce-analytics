@@ -1,0 +1,252 @@
+Employee_ID,Department,Location,Contract_Type,Gender,Hire_Date,Termination_Date,Employment_Status,Separation_Reason,Annual_Gross_Salary_EUR,Engagement_Score_5pt
+EMP-1001,Digital Engineering,Remote (Portugal),Permanent (Sem Termo),Male,2024-06-12,,Active,,34500,5.0
+EMP-1002,Digital Engineering,Remote (Portugal),Fixed-Term (12m),Female,2025-12-08,,Active,,30400,3.5
+EMP-1003,Product & UX,Lisbon,Permanent (Sem Termo),Female,2025-10-07,,Active,,46700,4.1
+EMP-1004,People & Culture,Lisbon,Permanent (Sem Termo),Female,2022-12-11,,Active,,30400,4.7
+EMP-1005,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2026-07-17,,Active,,34600,3.3
+EMP-1006,IT Operations,Lisbon ,Intern / Working Student,Male,2026-02-01,2026-03-31,Terminated,Involuntary - End of Contract,17300,2.2
+EMP-1007,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2023-11-27,2026-05-19,Terminated,Voluntary - Career Growth,38100,2.6
+EMP-1008,Finance & Legal,Lisbon,Permanent (Sem Termo),Female,2022-07-10,,Active,,41900,3.6
+EMP-1009,IT Operations,Lisbon,Permanent (Sem Termo),Male,2022-12-17,2023-12-23,Terminated,Voluntary - Career Growth,40100,2.9
+EMP-1010,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2024-08-29,,Active,,36900,4.3
+EMP-1011,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2023-07-02,,Active,,40300,4.9
+EMP-1012,IT Operations,Lisbon,Permanent (Sem Termo),Female,2024-03-08,2024-07-30,Terminated,Voluntary - Career Growth,34700,3.3
+EMP-1013,Product & UX,Lisbon,Permanent (Sem Termo),Female,2023/07/29,,Active,,38900,4.3
+EMP-1014,IT Operations,Lisbon,Permanent (Sem Termo),Female,2024-02-18,2025-07-17,Terminated,Voluntary - Career Growth,37600,2.8
+EMP-1015,Digital Engineering,Remote (Portugal),Permanent (Sem Termo),Female,2024-10-28,,Active,,41100,3.6
+EMP-1016,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2026-05-08,,Active,,49500,3.8
+EMP-1017,People & Culture,Braga,Permanent (Sem Termo),Male,2026-06-29,,Active,,42700,4.5
+EMP-1018,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2023-01-24,,Active,,47200,3.4
+EMP-1019,Product & UX,Lisbon,Permanent (Sem Termo),Female,2021-06-09,2022-11-02,Terminated,Involuntary - End of Contract,48500,3.3
+EMP-1020,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2024-07-26,,Active,,50000,3.4
+EMP-1021,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2026-05-09,,Active,,41100,4.6
+EMP-1022,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2025-08-19,,Active,,49600,5.0
+EMP-1023,Product & UX,Lisbon,Permanent (Sem Termo),Female,2026-02-05,2026-06-20,Terminated,Involuntary - Performance,37900,3.4
+EMP-1024,IT Operations,Lisbon,Permanent (Sem Termo),Male,2025-01-22,,Active,,43900,3.6
+EMP-1025,Finance & Legal,Lisbon,Permanent (Sem Termo),Male,2023-01-17,,Active,,38700,4.7
+EMP-1026,Data & Analytics,Braga,Permanent (Sem Termo),Female,2023-09-19,2025-03-18,Terminated,Involuntary - End of Contract,37100,3.4
+EMP-1027,Product & UX,Lisbon,Fixed-Term (12m),Male,2024-08-07,,Active,,35600,3.6
+EMP-1028,People & Culture,Lisbon,Permanent (Sem Termo),Male,2024-10-01,,Active,,37900,4.1
+EMP-1029,Finance & Legal,Lisbon,Permanent (Sem Termo),Male,2022-06-22,,Active,,42400,4.1
+EMP-1030,Product & UX,Lisbon,Permanent (Sem Termo),Non-Binary / Prefer not to say,2022-03-27,,Active,,38300,3.7
+EMP-1031,Product & UX,Lisbon,Permanent (Sem Termo),Male,2023-11-04,2025-09-25,Terminated,Voluntary - Career Growth,41500,3.3
+EMP-1032,Data & Analytics,Braga,Permanent (Sem Termo),Male,2021-03-07,2024-10-30,Terminated,Voluntary - Career Growth,38000,3.7
+EMP-1033,Digital Engineering,Braga,Permanent (Sem Termo),Female,2023-11-18,,Active,,50500,2.2
+EMP-1034,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2022-12-17,,Active,,36700,3.8
+EMP-1035,Product & UX,Braga,Permanent (Sem Termo),Female,2025-07-19,2026-09-18,Terminated,Involuntary - Performance,44500,2.0
+EMP-1036,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2025-05-02,,Active,,44900,3.7
+EMP-1037,Digital Engineering,Braga,Permanent (Sem Termo),Male,2024-01-21,,Active,,41500,4.3
+EMP-1038,Finance & Legal,Lisbon,Permanent (Sem Termo),Male,2025-02-05,2025-08-10,Terminated,Involuntary - End of Contract,37100,3.2
+EMP-1039,Digital Engineering,Remote (Portugal),Fixed-Term (12m),Female,2024-04-08,2024-07-10,Terminated,Voluntary - Career Growth,34800,2.8
+EMP-1040,IT Operations,Lisbon,Permanent (Sem Termo),Male,2024-12-31,2025-07-27,Terminated,Voluntary - Relocation/Personal,41600,3.0
+EMP-1041,People & Culture,Lisbon,Permanent (Sem Termo),Female,2024-08-19,,Active,,30000,4.1
+EMP-1042,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2022-04-18,,Active,,52600,4.9
+EMP-1043,Digital Engineering,Braga,Permanent (Sem Termo),Male,2023-05-10,,Active,,52200,3.2
+EMP-1044,Finance & Legal,Remote (Portugal),Intern / Working Student,Male,2021-05-10,,Active,,15000,3.9
+EMP-1045,Product & UX,Lisbon,Permanent (Sem Termo),Female,2023-08-20,,Active,,36100,5.0
+EMP-1046,Digital Engineering,Lisbon,Fixed-Term (12m),Female,2023-03-04,,Active,,34000,4.4
+EMP-1047,Product & UX,Lisbon,Permanent (Sem Termo),Male,2023-04-12,,Active,,40400,4.2
+EMP-1048,Digital Engineering,Remote (Portugal),Fixed-Term (12m),Male,2021-07-29,,Active,,30000,4.7
+EMP-1049,Digital Engineering,Remote (Portugal),Intern / Working Student,Male,2021-04-10,2025-06-11,Terminated,Voluntary - Career Growth,18600,2.8
+EMP-1050,IT Operations,Braga,Intern / Working Student,Male,2021-05-06,,Active,,19000,4.8
+EMP-1051,IT Operations,Lisbon,Permanent (Sem Termo),Female,2023-04-19,,Active,,31800,4.3
+EMP-1052,Product & UX,Lisbon,Permanent (Sem Termo),Male,2024-04-29,,Active,,50300,3.8
+EMP-1053,Product & UX,Lisbon,Intern / Working Student,Male,2023-10-01,,Active,,17600,5.0
+EMP-1054,Digital Engineering,Braga,Permanent (Sem Termo),Male,2025-07-01,,Active,,37700,4.0
+EMP-1055,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2025-11-29,,Active,,37000,3.9
+EMP-1056,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2023-01-11,,Active,,51200,5.0
+EMP-1057,Finance & Legal,Remote (Portugal),Permanent (Sem Termo),Male,2022-07-15,,Active,,38600,3.1
+EMP-1058,Product & UX,Lisbon,Permanent (Sem Termo),Female,2026-02-09,,Active,,36100,4.1
+EMP-1059,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2026-04-10,,Active,,52400,3.8
+EMP-1060,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2025-12-26,,Active,,38500,3.7
+EMP-1061,Finance & Legal,Remote (Portugal),Permanent (Sem Termo),Female,2025-10-01,,Active,,38000,4.4
+EMP-1062,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2026-01-30,2026-11-19,Terminated,Voluntary - Relocation/Personal,49300,3.1
+EMP-1063,Product & UX,Lisbon,Permanent (Sem Termo),Male,2026-03-24,,Active,,44000,3.2
+EMP-1064,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2023-06-10,2026-03-24,Terminated,Voluntary - Career Growth,51700,3.1
+EMP-1065,People & Culture,Braga,Permanent (Sem Termo),Female,2021-10-22,2024-11-20,Terminated,Voluntary - Career Growth,42900,2.3
+EMP-1066,IT Operations,Lisbon,Permanent (Sem Termo),Female,2024-10-26,,Active,,32400,3.6
+EMP-1067,IT Operations,Lisbon,Permanent (Sem Termo),Female,2023-12-23,,Active,,40600,3.6
+EMP-1068,Finance & Legal,Braga,Permanent (Sem Termo),Female,2024-09-23,2025-09-22,Terminated,Voluntary - Career Growth,35400,2.7
+EMP-1069,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2026-09-02,,Active,,41000,4.6
+EMP-1070,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2023-09-08,,Active,,42400,4.7
+EMP-1071,Digital Engineering,Braga,Fixed-Term (12m),Male,2025-06-06,,Active,,29300,4.2
+EMP-1072,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2024-01-05,2025-09-08,Terminated,Voluntary - Career Growth,38300,2.9
+EMP-1073,Digital Engineering,Braga,Permanent (Sem Termo),Male,2025-09-23,2025-12-13,Terminated,Voluntary - Career Growth,47200,2.7
+EMP-1074,Digital Engineering,Braga,Permanent (Sem Termo),Female,2026-09-09,2026-10-28,Terminated,Involuntary - End of Contract,50900,3.8
+EMP-1075,People & Culture,Lisbon,Fixed-Term (12m),Male,2025-03-27,,Active,,25100,4.1
+EMP-1076,Data & Analytics,Braga,Permanent (Sem Termo),Male,2022-04-01,2026-02-14,Terminated,Voluntary - Career Growth,43100,2.8
+EMP-1077,Data & Analytics,Braga,Permanent (Sem Termo),Male,2021-08-26,,Active,,47500,4.2
+EMP-1078,Product & UX,Lisbon,Intern / Working Student,Female,2022-09-16,,Active,,17400,4.2
+EMP-1079,Finance & Legal,Remote (Portugal),Permanent (Sem Termo),Male,2024-01-12,,Active,,41500,3.3
+EMP-1080,Data & Analytics,Remote (Portugal),Intern / Working Student,Male,2025-12-06,,Active,,15800,4.8
+EMP-1081,Product & UX,Lisbon,Permanent (Sem Termo),Male,2023-10-09,2026-04-23,Terminated,Voluntary - Career Growth,40600,2.6
+EMP-1082,Product & UX,Lisbon,Permanent (Sem Termo),Male,2025-06-23,,Active,,50200,3.5
+EMP-1083,IT Operations,Lisbon,Permanent (Sem Termo),Female,2022-05-08,2026-02-19,Terminated,Voluntary - Relocation/Personal,44700,3.1
+EMP-1084,Digital Engineering,Braga,Permanent (Sem Termo),Female,2025-03-22,2026-06-22,Terminated,Involuntary - End of Contract,47600,3.9
+EMP-1085,Product & UX,Lisbon,Permanent (Sem Termo),Female,2021-05-10,,Active,,36000,3.6
+EMP-1086,Product & UX,Lisbon,Permanent (Sem Termo),Male,2024-03-23,2025-11-07,Terminated,Voluntary - Relocation/Personal,42400,2.8
+EMP-1087,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2024-08-25,,Active,,39200,4.3
+EMP-1088,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2026-05-28,,Active,,51300,3.8
+EMP-1089,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2024-01-02,,Active,,50100,2.8
+EMP-1090,Digital Engineering,Remote (Portugal),Fixed-Term (12m),Female,2022-11-30,,Active,,29200,3.9
+EMP-1091,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2026-04-08,,Active,,49600,4.2
+EMP-1092,Digital Engineering,Remote (Portugal),Permanent (Sem Termo),Male,2026-09-26,,Active,,51300,4.3
+EMP-1093,People & Culture,Braga,Permanent (Sem Termo),Male,2024-12-16,,Active,,31700,2.7
+EMP-1094,Digital Engineering,Braga,Permanent (Sem Termo),Male,2026-01-20,,Active,,38000,3.5
+EMP-1095,People & Culture,Lisbon,Permanent (Sem Termo),Male,2024-10-01,,Active,,29900,3.2
+EMP-1096,Product & UX,Lisbon,Permanent (Sem Termo),Male,2022-05-12,,Active,,52400,4.5
+EMP-1097,Finance & Legal,Braga,Permanent (Sem Termo),Male,2025-12-15,,Active,,41500,4.0
+EMP-1098,Finance & Legal,Braga,Fixed-Term (12m),Male,2024-09-19,,Active,,27100,4.4
+EMP-1099,Digital Engineering,Lisbon,Fixed-Term (12m),Female,2024-01-06,,Active,,35700,4.0
+EMP-1100,IT Operations,Lisbon,Fixed-Term (12m),Male,2025-12-23,,Active,,28800,3.8
+EMP-1101,Digital Engineering,Braga,Permanent (Sem Termo),Male,2023-05-08,2025-02-18,Terminated,Voluntary - Career Growth,38100,1.9
+EMP-1102,People & Culture,Braga,Permanent (Sem Termo),Female,2025-02-18,2026-10-11,Terminated,Voluntary - Career Growth,30000,2.8
+EMP-1103,Product & UX,Lisbon,Fixed-Term (12m),Non-Binary / Prefer not to say,2026-10-27,,Active,,29200,3.0
+EMP-1104,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2024-03-05,,Active,,51200,4.1
+EMP-1105,Product & UX,Braga,Permanent (Sem Termo),Male,2024-12-08,,Active,,35100,3.6
+EMP-1106,IT Operations,Lisbon,Permanent (Sem Termo),Female,2023-11-25,,Active,,42600,3.7
+EMP-1107,Digital Engineering,Lisbon,Fixed-Term (12m),Female,2024-03-28,2024-07-20,Terminated,Voluntary - Relocation/Personal,33500,2.4
+EMP-1108,Digital Engineering,Braga,Permanent (Sem Termo),Female,2025-05-27,2025-09-10,Terminated,Involuntary - End of Contract,51600,2.7
+EMP-1109,IT Operations,Remote (Portugal),Fixed-Term (12m),Male,2025-04-30,,Active,,28000,4.2
+EMP-1110,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2023-04-18,2023-11-16,Terminated,Voluntary - Career Growth,41800,3.8
+EMP-1111,Digital Engineering,Braga,Permanent (Sem Termo),Female,2023-12-29,,Active,,43800,4.8
+EMP-1112,Finance & Legal,Braga,Fixed-Term (12m),Male,2023-08-30,,Active,,25800,3.9
+EMP-1113,Data & Analytics,Lisbon,Fixed-Term (12m),Male,2022-11-04,,Active,,30500,4.1
+EMP-1114,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2025-04-28,,Active,,46600,4.8
+EMP-1115,IT Operations,Lisbon,Intern / Working Student,Male,2021-06-22,,Active,,16300,3.5
+EMP-1116,People & Culture,Lisbon,Permanent (Sem Termo),Female,2025-08-04,,Active,,43900,4.0
+EMP-1117,Data & Analytics,Braga,Permanent (Sem Termo),Female,2023-10-16,2024-06-21,Terminated,Voluntary - Relocation/Personal,35400,3.5
+EMP-1118,Data & Analytics,Lisbon,Intern / Working Student,Female,2025-04-08,2026-02-18,Terminated,Voluntary - Career Growth,15500,3.6
+EMP-1119,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2024-03-27,,Active,,50500,4.8
+EMP-1120,Digital Engineering,Braga,Fixed-Term (12m),Male,2024-02-11,,Active,,31400,4.8
+EMP-1121,Product & UX,Lisbon,Permanent (Sem Termo),Male,2025-01-13,2026-09-06,Terminated,Voluntary - Relocation/Personal,47200,2.2
+EMP-1122,Digital Engineering,Braga,Permanent (Sem Termo),Male,2022-09-18,,Active,,52500,4.4
+EMP-1123,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2026-03-14,,Active,,34100,3.6
+EMP-1124,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2022-05-31,,Active,,39600,4.5
+EMP-1125,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2025-08-12,,Active,,51600,3.8
+EMP-1126,Finance & Legal,Lisbon,Fixed-Term (12m),Male,2023-03-26,2024-01-01,Terminated,Voluntary - Relocation/Personal,29800,2.7
+EMP-1127,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2023-04-27,,Active,,36900,4.4
+EMP-1128,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2025-08-11,,Active,,37900,4.4
+EMP-1129,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2023-12-27,,Active,,46900,3.4
+EMP-1130,IT Operations,Lisbon,Fixed-Term (12m),Male,2022-03-07,,Active,,27600,5.0
+EMP-1131,IT Operations,Lisbon,Permanent (Sem Termo),Male,2024-04-12,,Active,,43500,4.4
+EMP-1132,Digital Engineering,Lisbon,Intern / Working Student,Female,2024-10-18,2026-09-12,Terminated,Voluntary - Career Growth,16700,3.8
+EMP-1133,Digital Engineering,Lisbon,Intern / Working Student,Female,2021-04-12,,Active,,15200,3.7
+EMP-1134,IT Operations,Lisbon,Permanent (Sem Termo),Female,2026-05-01,2026-07-18,Terminated,Voluntary - Career Growth,39200,3.5
+EMP-1135,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2022-07-27,,Active,,47900,5.0
+EMP-1136,Finance & Legal,Lisbon,Fixed-Term (12m),Female,2024-11-13,,Active,,27100,4.0
+EMP-1137,IT Operations,Lisbon,Permanent (Sem Termo),Female,2021-11-28,2022-06-15,Terminated,Voluntary - Career Growth,44100,3.3
+EMP-1138,Product & UX,Braga,Permanent (Sem Termo),Female,2026-06-30,,Active,,36800,3.7
+EMP-1139,Finance & Legal,Lisbon,Permanent (Sem Termo),Male,2022-03-20,2024-05-29,Terminated,Voluntary - Relocation/Personal,38300,3.8
+EMP-1140,Digital Engineering,Braga,Permanent (Sem Termo),Male,2024-05-31,2024-11-22,Terminated,Voluntary - Relocation/Personal,34800,2.9
+EMP-1141,Data & Analytics,Braga,Permanent (Sem Termo),Female,2024-10-16,,Active,,51400,4.9
+EMP-1142,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2022-04-04,,Active,,34700,3.6
+EMP-1143,Product & UX,Lisbon,Permanent (Sem Termo),Female,2025-08-30,,Active,,46800,2.8
+EMP-1144,Finance & Legal,Lisbon,Permanent (Sem Termo),Female,2025-12-17,,Active,,34600,3.1
+EMP-1145,Product & UX,Lisbon,Fixed-Term (12m),Male,2023-06-17,,Active,,34800,4.0
+EMP-1146,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2024-10-17,,Active,,48000,4.9
+EMP-1147,People & Culture,Braga,Permanent (Sem Termo),Female,2024-06-18,,Active,,32800,5.0
+EMP-1148,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2024-05-06,2026-09-17,Terminated,Voluntary - Relocation/Personal,49200,3.9
+EMP-1149,IT Operations,Lisbon,Fixed-Term (12m),Male,2024-07-04,,Active,,24800,3.4
+EMP-1150,Finance & Legal,Lisbon,Fixed-Term (12m),Female,2023-01-01,,Active,,26600,3.6
+EMP-1151,People & Culture,Lisbon,Permanent (Sem Termo),Male,2024-05-05,,Active,,41800,4.7
+EMP-1152,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2025-12-11,,Active,,49200,4.7
+EMP-1153,IT Operations,Lisbon,Permanent (Sem Termo),Male,2025-12-06,,Active,,41600,4.0
+EMP-1154,IT Operations,Lisbon,Permanent (Sem Termo),Female,2023-11-02,2024-03-05,Terminated,Involuntary - End of Contract,42700,3.2
+EMP-1155,IT Operations,Braga,Permanent (Sem Termo),Female,2021-07-11,2026-03-24,Terminated,Voluntary - Career Growth,43600,4.3
+EMP-1156,Digital Engineering,Lisbon,Intern / Working Student,Female,2022-03-01,,Active,,18400,5.0
+EMP-1157,Digital Engineering,Braga,Fixed-Term (12m),Male,2024-06-25,,Active,,30400,4.8
+EMP-1158,Product & UX,Lisbon,Permanent (Sem Termo),Male,2023-11-07,2025-01-20,Terminated,Voluntary - Career Growth,41500,3.4
+EMP-1159,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2023-07-08,,Active,,35300,5.0
+EMP-1160,Product & UX,Remote (Portugal),Permanent (Sem Termo),Non-Binary / Prefer not to say,2022-07-03,,Active,,40600,4.0
+EMP-1161,Finance & Legal,Braga,Fixed-Term (12m),Male,2024-01-13,,Active,,28600,3.5
+EMP-1162,IT Operations,Lisbon,Fixed-Term (12m),Female,2025-09-09,,Active,,26600,4.6
+EMP-1163,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2025-08-05,2026-01-30,Terminated,Voluntary - Career Growth,37300,3.1
+EMP-1164,IT Operations,Lisbon,Permanent (Sem Termo),Male,2024-08-17,,Active,,33200,3.6
+EMP-1165,People & Culture,Braga,Permanent (Sem Termo),Female,2023-11-12,2026-06-03,Terminated,Voluntary - Career Growth,34500,2.9
+EMP-1166,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2023-07-28,,Active,,42200,4.4
+EMP-1167,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2025-09-21,,Active,,36200,4.7
+EMP-1168,Digital Engineering,Lisbon,Fixed-Term (12m),Male,2024-06-27,,Active,,30200,4.3
+EMP-1169,Digital Engineering,Lisbon,Permanent (Sem Termo),Non-Binary / Prefer not to say,2022-11-15,2025-06-10,Terminated,Involuntary - End of Contract,34000,3.1
+EMP-1170,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2024-07-19,,Active,,44100,2.7
+EMP-1171,IT Operations,Remote (Portugal),Fixed-Term (12m),Female,2021-10-25,,Active,,29000,5.0
+EMP-1172,Data & Analytics,Braga,Permanent (Sem Termo),Male,2025-09-09,,Active,,40800,4.1
+EMP-1173,Product & UX,Braga,Permanent (Sem Termo),Female,2023-08-02,2025-07-23,Terminated,Involuntary - Performance,45700,2.6
+EMP-1174,Digital Engineering,Lisbon,Fixed-Term (12m),Male,2024-04-27,,Active,,29700,4.5
+EMP-1175,Digital Engineering,Lisbon,Intern / Working Student,Female,2023-06-16,,Active,,17100,4.3
+EMP-1176,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2024-01-25,,Active,,41600,4.7
+EMP-1177,People & Culture,Lisbon,Permanent (Sem Termo),Male,2022-08-11,,Active,,33700,3.7
+EMP-1178,Product & UX,Lisbon,Permanent (Sem Termo),Male,2022-08-19,2025-02-10,Terminated,Voluntary - Relocation/Personal,46400,2.9
+EMP-1179,Digital Engineering,Braga,Fixed-Term (12m),Male,2023-09-26,,Active,,34000,4.4
+EMP-1180,Data & Analytics,Braga,Permanent (Sem Termo),Male,2025-05-04,2026-04-22,Terminated,Involuntary - End of Contract,41600,3.0
+EMP-1181,Digital Engineering,Lisbon,Fixed-Term (12m),Male,2025-03-28,,Active,,31000,5.0
+EMP-1182,Finance & Legal,Lisbon,Fixed-Term (12m),Female,2025-05-22,2026-05-31,Terminated,Voluntary - Career Growth,27300,2.6
+EMP-1183,Product & UX,Braga,Permanent (Sem Termo),Female,2026-03-12,,Active,,38000,3.6
+EMP-1184,IT Operations,Lisbon,Permanent (Sem Termo),Female,2026-02-17,,Active,,43400,2.8
+EMP-1185,IT Operations,Lisbon,Permanent (Sem Termo),Female,2021-05-13,,Active,,31700,3.8
+EMP-1186,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2024-11-25,2026-06-20,Terminated,Voluntary - Career Growth,46400,3.7
+EMP-1187,Finance & Legal,Lisbon,Permanent (Sem Termo),Female,2026-03-12,,Active,,30500,2.4
+EMP-1188,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2024-06-19,,Active,,38400,3.5
+EMP-1189,People & Culture,Braga,Permanent (Sem Termo),Female,2024-10-17,,Active,,41900,2.9
+EMP-1190,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2025-04-16,2025-07-17,Terminated,Involuntary - End of Contract,38600,2.1
+EMP-1191,Digital Engineering,Braga,Permanent (Sem Termo),Male,2022-05-14,,Active,,49900,3.7
+EMP-1192,People & Culture,Lisbon,Permanent (Sem Termo),Male,2026-03-16,2026-08-14,Terminated,Involuntary - End of Contract,43100,2.6
+EMP-1193,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2023-08-20,,Active,,47400,4.2
+EMP-1194,Product & UX,Lisbon,Fixed-Term (12m),Female,2022-07-09,,Active,,31600,4.4
+EMP-1195,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2022-01-24,2026-01-16,Terminated,Involuntary - Performance,34100,2.1
+EMP-1196,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2024-05-18,,Active,,48400,5.0
+EMP-1197,Finance & Legal,Braga,Permanent (Sem Termo),Male,2022-12-28,2025-06-30,Terminated,Voluntary - Career Growth,32500,2.8
+EMP-1198,Product & UX,Braga,Permanent (Sem Termo),Female,2026-03-05,,Active,,47000,4.9
+EMP-1199,Finance & Legal,Lisbon,Permanent (Sem Termo),Female,2026-04-25,,Active,,37900,3.9
+EMP-1200,Product & UX,Remote (Portugal),Fixed-Term (12m),Female,2023-10-30,,Active,,29700,4.1
+EMP-1201,Product & UX,Lisbon,Permanent (Sem Termo),Male,2026-03-17,2026-08-27,Terminated,Voluntary - Career Growth,46500,3.7
+EMP-1202,People & Culture,Lisbon,Fixed-Term (12m),Female,2025-09-02,,Active,,28100,4.2
+EMP-1203,Finance & Legal,Lisbon,Fixed-Term (12m),Male,2024-08-05,,Active,,29800,3.5
+EMP-1204,Product & UX,Lisbon,Permanent (Sem Termo),Male,2024-03-07,,Active,,47400,4.1
+EMP-1205,IT Operations,Braga,Permanent (Sem Termo),Female,2022-11-06,,Active,,42200,4.8
+EMP-1206,Data & Analytics,Braga,Permanent (Sem Termo),Male,2026-01-22,,Active,,50800,4.3
+EMP-1207,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2021-08-12,,Active,,42900,3.5
+EMP-1208,Data & Analytics,Braga,Permanent (Sem Termo),Female,2024-10-26,,Active,,38600,2.9
+EMP-1209,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2024-12-01,,Active,,48300,3.4
+EMP-1210,Data & Analytics,Lisbon,Permanent (Sem Termo),Male,2026-02-06,,Active,,45700,4.6
+EMP-1211,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2024-10-02,,Active,,35400,4.5
+EMP-1212,Digital Engineering,Remote (Portugal),Permanent (Sem Termo),Male,2025-03-25,,Active,,39100,4.1
+EMP-1213,Product & UX,Lisbon,Permanent (Sem Termo),Male,2025-09-28,,Active,,44100,4.5
+EMP-1214,Digital Engineering,Remote (Portugal),Permanent (Sem Termo),Female,2024-03-24,2024-12-30,Terminated,Voluntary - Relocation/Personal,41200,2.9
+EMP-1215,Product & UX,Lisbon,Permanent (Sem Termo),Female,2021-09-19,2023-01-15,Terminated,Voluntary - Career Growth,35200,3.7
+EMP-1216,IT Operations,Lisbon,Permanent (Sem Termo),Female,2025-10-25,,Active,,37700,3.8
+EMP-1217,Finance & Legal,Lisbon,Permanent (Sem Termo),Male,2022-08-21,,Active,,32300,4.7
+EMP-1218,Finance & Legal,Lisbon,Permanent (Sem Termo),Female,2023-03-05,,Active,,43400,3.9
+EMP-1219,IT Operations,Lisbon,Permanent (Sem Termo),Male,2025-02-07,,Active,,40100,4.0
+EMP-1220,Product & UX,Braga,Intern / Working Student,Male,2021-06-28,,Active,,18100,4.2
+EMP-1221,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2024-12-25,,Active,,42900,3.3
+EMP-1222,People & Culture,Lisbon,Permanent (Sem Termo),Male,2022-11-17,,Active,,33800,3.8
+EMP-1223,Product & UX,Lisbon,Intern / Working Student,Female,2025-10-08,,Active,,18700,4.7
+EMP-1224,Product & UX,Braga,Intern / Working Student,Female,2026-05-27,,Active,,16700,3.0
+EMP-1225,IT Operations,Braga,Permanent (Sem Termo),Female,2023-06-17,,Active,,40700,5.0
+EMP-1226,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2023-07-22,,Active,,50800,3.8
+EMP-1227,Digital Engineering,Lisbon,Intern / Working Student,Male,2021-08-12,,Active,,16100,4.5
+EMP-1228,People & Culture,Braga,Permanent (Sem Termo),Female,2024-08-08,,Active,,29500,3.7
+EMP-1229,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2023-06-08,,Active,,46700,4.9
+EMP-1230,Data & Analytics,Braga,Permanent (Sem Termo),Female,2024-10-26,,Active,,37100,3.4
+EMP-1231,Product & UX,Braga,Fixed-Term (12m),Male,2023-02-07,,Active,,29800,4.9
+EMP-1232,Data & Analytics,Braga,Permanent (Sem Termo),Female,2023-02-09,,Active,,34500,3.8
+EMP-1233,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2022-09-25,,Active,,44600,3.4
+EMP-1234,IT Operations,Lisbon,Permanent (Sem Termo),Female,2023-07-01,2026-01-08,Terminated,Voluntary - Career Growth,31200,2.8
+EMP-1235,Digital Engineering,Lisbon,Permanent (Sem Termo),Female,2024-01-13,,Active,,34900,4.2
+EMP-1236,People & Culture,Braga,Intern / Working Student,Female,2023-08-04,,Active,,15900,3.4
+EMP-1237,Product & UX,Lisbon,Fixed-Term (12m),Male,2026-02-13,,Active,,31200,3.6
+EMP-1238,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2021-03-22,,Active,,39200,5.0
+EMP-1239,Product & UX,Lisbon,Intern / Working Student,Male,2021-07-16,,Active,,16700,4.8
+EMP-1240,Product & UX,Lisbon,Permanent (Sem Termo),Male,2024-01-17,,Active,,35500,4.3
+EMP-1241,Digital Engineering,Braga,Permanent (Sem Termo),Male,2024-01-11,2025-08-30,Terminated,Voluntary - Career Growth,35000,2.4
+EMP-1242,Finance & Legal,Lisbon,Permanent (Sem Termo),Female,2026-01-11,,Active,,32600,5.0
+EMP-1243,Finance & Legal,Remote (Portugal),Permanent (Sem Termo),Male,2023-03-23,2023-07-28,Terminated,Voluntary - Career Growth,41000,3.2
+EMP-1244,Finance & Legal,Lisbon,Fixed-Term (12m),Male,2022-11-05,,Active,,25800,4.0
+EMP-1245,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2022-06-02,2023-05-25,Terminated,Voluntary - Career Growth,38500,2.8
+EMP-1246,Digital Engineering,Braga,Fixed-Term (12m),Male,2024-04-26,,Active,,29700,4.6
+EMP-1247,Data & Analytics,Braga,Permanent (Sem Termo),Female,2023-02-28,,Active,,42700,4.0
+EMP-1248,Digital Engineering,Braga,Intern / Working Student,Female,2026-09-01,,Active,,16500,4.2
+EMP-1249,Product & UX,Braga,Permanent (Sem Termo),Female,2025-05-08,2025-10-17,Terminated,Voluntary - Career Growth,48500,3.6
+EMP-1250,Digital Engineering,Lisbon,Permanent (Sem Termo),Male,2026-07-29,2026-10-21,Terminated,Voluntary - Career Growth,36000,3.8
+EMP-1021,Data & Analytics,Lisbon,Permanent (Sem Termo),Female,2026-05-09,,Active,,41100,4.6
