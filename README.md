@@ -23,8 +23,8 @@ People & Culture teams rely on accurate, standardized workforce metrics to monit
 │       └── hr_employees_cleaned.xlsx     # Validated & standardized employee table
 ├── power-query/
 │   └── clean_employees.pq                # Power Query M-code transformation script
-├── power-bi/
-│   └── Workforce_Insights_Dashboard.pbix # Interactive Power BI report & data model (17 DAX measures)
+├── power-bi/ 
+│   └── Workforce_Insights_Dashboard.pbix # Interactive Power BI report & data model (23 DAX measures)
 ├── assets/
 │   ├── page1_overview.png                # Page 1 high-resolution dashboard screenshot
 │   └── page2_capacity_absence.png        # Page 2 high-resolution dashboard screenshot
